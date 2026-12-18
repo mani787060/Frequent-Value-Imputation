@@ -494,7 +494,3 @@ Possible extensions of this project include:
 - Studying the effect of imputation under MCAR, MAR, and MNAR scenarios.
 
 ---
-
-**Author:** [Mani Ratan](https://github.com/mani787060)
-
-**GitHub Repository:** [Frequent-Value-Imputation](https://github.com/mani787060/Frequent-Value-Imputation)
